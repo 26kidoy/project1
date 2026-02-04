@@ -1,1 +1,1 @@
-# My WebAct Project
+# WebAct Project
